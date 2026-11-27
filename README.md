@@ -143,6 +143,14 @@ Successful analytics starts with understanding business problems, defining trust
       <sub><b>Selected:</b> logistic regression · compared with Random Forest, Gradient Boosting, SVM (RBF) and a baseline</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YoussefSaeed1/online-shoppers-purchase-intent"><img src="assets/online-shoppers.jpg" alt="Online shopper purchase intent: KNN vs Decision Tree comparison"></a>
+      <b>Online Shopper Purchase Intent</b> <sub>(Python + scikit-learn)</sub><br>
+      <sub>Decision Tree vs KNN on 12,330 sessions (test F1 0.65 vs 0.47, ROC AUC 0.92 vs 0.73), with a leakage audit: 79% of the signal comes from PageValues, and without it F1 falls to 0.31. Duplicate-aware grouped split included.</sub><br>
+      <sub><b>Selected:</b> Decision Tree · compared with KNN and an all-negative baseline</sub>
+    </td>
+  </tr>
 </table>
 
 ## 📊 Featured Power BI projects
