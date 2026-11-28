@@ -241,6 +241,7 @@ Every project starts from the decision it supports. Each one is a Power BI Proje
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
 | [**portfolio**](https://github.com/YoussefSaeed1/portfolio) · [live](https://youssefsaeed-portfolio.vercel.app/) | Personal portfolio website: analytics, Power BI and machine learning projects, skills, experience and speaking | 🌐 HTML | Nov 2026 |
+| [**online-shoppers-purchase-intent**](https://github.com/YoussefSaeed1/online-shoppers-purchase-intent) | Predicting online shopper purchase intent with KNN vs Decision Tree (UCI dataset, 12K sessions), including leakage audit and duplicate-aware sensitivity analysis. | 📓 Jupyter Notebook | Nov 2026 |
 | [**intelligent-demand-forecasting**](https://github.com/YoussefSaeed1/intelligent-demand-forecasting) · [live](https://idf-web.vercel.app) | ML vs baseline demand forecasting on Store Item & M5 (Walmart), with inventory simulation, Power BI report and a live Next.js/FastAPI research app | 🐍 Python | Nov 2026 |
 | [**supply-chain-planning-control-tower**](https://github.com/YoussefSaeed1/supply-chain-planning-control-tower) · [live](https://youssefsaeed-portfolio.vercel.app/demos/supply-chain/) | Supply chain planning control tower: MPS, BOM explosion, MRP netting, shortages, procurement and capacity on synthetic data | 🐍 Python | Nov 2026 |
 | [**powerbi-projects**](https://github.com/YoussefSaeed1/powerbi-projects) | Power BI dashboards built around business questions, with findings and full report pages | 🐍 Python | Oct 2026 |
