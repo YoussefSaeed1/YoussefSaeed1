@@ -240,11 +240,11 @@ Every project starts from the decision it supports. Each one is a Power BI Proje
 <!-- REPOS:START -->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
+| [**powerbi-projects**](https://github.com/YoussefSaeed1/powerbi-projects) | Power BI dashboards built around business questions, with findings and full report pages | 🐍 Python | Dec 2026 |
 | [**portfolio**](https://github.com/YoussefSaeed1/portfolio) · [live](https://youssefsaeed-portfolio.vercel.app/) | Personal portfolio website: analytics, Power BI and machine learning projects, skills, experience and speaking | 🌐 HTML | Dec 2026 |
 | [**online-shoppers-purchase-intent**](https://github.com/YoussefSaeed1/online-shoppers-purchase-intent) | Predicting online shopper purchase intent with KNN vs Decision Tree (UCI dataset, 12K sessions), including leakage audit and duplicate-aware sensitivity analysis. | 📓 Jupyter Notebook | Nov 2026 |
 | [**intelligent-demand-forecasting**](https://github.com/YoussefSaeed1/intelligent-demand-forecasting) · [live](https://idf-web.vercel.app) | ML vs baseline demand forecasting on Store Item & M5 (Walmart), with inventory simulation, Power BI report and a live Next.js/FastAPI research app | 🐍 Python | Nov 2026 |
 | [**supply-chain-planning-control-tower**](https://github.com/YoussefSaeed1/supply-chain-planning-control-tower) · [live](https://youssefsaeed-portfolio.vercel.app/demos/supply-chain/) | Supply chain planning control tower: MPS, BOM explosion, MRP netting, shortages, procurement and capacity on synthetic data | 🐍 Python | Nov 2026 |
-| [**powerbi-projects**](https://github.com/YoussefSaeed1/powerbi-projects) | Power BI dashboards built around business questions, with findings and full report pages | 🐍 Python | Oct 2026 |
 | [**ERD-Kiwilytics-Project**](https://github.com/YoussefSaeed1/ERD-Kiwilytics-Project) | Entity Relationship Diagram for a sales and order-management database | — | Oct 2026 |
 | [**vehicle-price-prediction**](https://github.com/YoussefSaeed1/vehicle-price-prediction) | Predicting car MSRP from specs with scikit-learn: leak-free pipeline, Gradient Boosting (6.9% MAPE), unseen-model evaluation | 📓 Jupyter Notebook | Oct 2026 |
 | [**Heart_Disease_Project**](https://github.com/YoussefSaeed1/Heart_Disease_Project) | Heart disease risk on the UCI Cleveland data: leak-free scikit-learn pipeline, repeated CV (ROC AUC 0.90), data validation, model card and a Streamlit app | 📓 Jupyter Notebook | Oct 2026 |
