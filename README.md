@@ -21,7 +21,7 @@
 
 Data Analytics Tech Lead specialising in **analytics, business intelligence, data science, machine learning and AI**. I help organisations turn complex data into **trusted insights, scalable analytics solutions and better decisions**, connecting business needs with technology to create measurable impact. 5+ years across **pharma, insurance, fintech, automotive and poultry**.
 
-- 💼 **Now:** Data Analytics Tech Lead at **Eva Pharma**
+- 💼 **Now:** Data Analytics Tech Lead at **Eva Pharma**, leading data analytics and data engineering end to end
 - 🌍 **Community:** Community Manager at **People of Data**, 15+ meetups organised
 - 🎤 **Speaking:** Panelist, *AI Without Limits* at Google I/O Extended New Cairo
 - 👨‍🏫 **Teaching:** 300+ learners taught in data analytics, Excel and Power BI
@@ -66,9 +66,21 @@ Successful analytics starts with understanding business problems, defining trust
 <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps">
 <img src="https://img.shields.io/badge/Microsoft_Fabric-1FB58F?style=flat-square" alt="Microsoft Fabric">
 <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
 <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
 <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate">
 <img src="https://img.shields.io/badge/Alteryx-0078C0?style=flat-square&logo=alteryx&logoColor=white" alt="Alteryx">
+
+**Ways of Working**
+<br>
+<img src="https://img.shields.io/badge/Data_Architecture-1F6B5E?style=flat-square" alt="Data Architecture">
+<img src="https://img.shields.io/badge/Data_Modeling-1F6B5E?style=flat-square" alt="Data Modeling">
+<img src="https://img.shields.io/badge/ETL_Pipelines-1F6B5E?style=flat-square" alt="ETL Pipelines">
+<img src="https://img.shields.io/badge/Data_Warehousing-1F6B5E?style=flat-square" alt="Data Warehousing">
+<img src="https://img.shields.io/badge/Data_Governance-1F6B5E?style=flat-square" alt="Data Governance">
+<img src="https://img.shields.io/badge/Data_Catalog-1F6B5E?style=flat-square" alt="Data Catalog">
+<img src="https://img.shields.io/badge/Data_Quality-1F6B5E?style=flat-square" alt="Data Quality">
+<img src="https://img.shields.io/badge/Statistics_%26_ML-1F6B5E?style=flat-square" alt="Statistics and ML">
 
 **Data Science & Machine Learning**
 <br>
