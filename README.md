@@ -149,24 +149,24 @@ Successful analytics starts with understanding business problems, defining trust
       <sub><b>Selected:</b> K-Means (k = 4) · compared with a Gaussian Mixture Model</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/YoussefSaeed1/online-shoppers-purchase-intent"><img src="assets/online-shoppers.jpg" alt="Online shopper purchase intent: KNN vs Decision Tree comparison"></a>
+      <b>Online Shopper Purchase Intent</b> <sub>(Python + scikit-learn)</sub><br>
+      <sub>Decision Tree vs KNN on 12,330 sessions (test F1 0.65 vs 0.47, ROC AUC 0.92 vs 0.73), with a leakage audit: 79% of the signal comes from PageValues, and without it F1 falls to 0.31. Duplicate-aware grouped split included.</sub><br>
+      <sub><b>Selected:</b> Decision Tree · compared with KNN and an all-negative baseline</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/vehicle-price-prediction"><img src="assets/vehicle-price.png" alt="Vehicle price prediction: actual vs predicted"></a>
       <b>Vehicle Price Prediction</b> <sub>(Python + scikit-learn)</sub><br>
       <sub>Prices 9,820 cars from their specs within 6.9% on average, and 10.2% on car models it has never seen. Leak-free pipeline with data validation and a model card.</sub><br>
       <sub><b>Selected:</b> Gradient Boosting · compared with Random Forest, Ridge regression and a median baseline</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/Heart_Disease_Project"><img src="assets/heart-disease.jpg" alt="Heart disease model: ROC curves and confusion matrix"></a>
       <b>❤️ Heart Disease Risk</b> <sub>(Python + scikit-learn + Streamlit)</sub><br>
       <sub>Logistic regression at a cross-validated ROC AUC of 0.90 on 303 patients, with data validation, a model card and a Streamlit app. Evaluated with repeated cross-validation.</sub><br>
       <sub><b>Selected:</b> logistic regression · compared with Random Forest, Gradient Boosting, SVM (RBF) and a baseline</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/YoussefSaeed1/online-shoppers-purchase-intent"><img src="assets/online-shoppers.jpg" alt="Online shopper purchase intent: KNN vs Decision Tree comparison"></a>
-      <b>Online Shopper Purchase Intent</b> <sub>(Python + scikit-learn)</sub><br>
-      <sub>Decision Tree vs KNN on 12,330 sessions (test F1 0.65 vs 0.47, ROC AUC 0.92 vs 0.73), with a leakage audit: 79% of the signal comes from PageValues, and without it F1 falls to 0.31. Duplicate-aware grouped split included.</sub><br>
-      <sub><b>Selected:</b> Decision Tree · compared with KNN and an all-negative baseline</sub>
     </td>
   </tr>
 </table>
