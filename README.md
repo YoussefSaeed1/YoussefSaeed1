@@ -145,7 +145,7 @@ Successful analytics starts with understanding business problems, defining trust
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/retail-customer-segmentation-rfm"><img src="assets/rfm-segmentation.jpg" alt="Retail customer segmentation with RFM features"></a>
       <b>Retail Customer Segmentation (RFM)</b> <sub>(Python + scikit-learn)</sub><br>
-      <sub>Which customers should a retailer protect, develop or win back first? Loyal high-value customers are 38.5% of customers and 85.9% of net spend. Built on 1,067,371 public transaction lines and checked on unseen customers.</sub><br>
+      <sub>Which customers should a retailer protect, develop or win back first? Loyal high-value customers are 38.5% of customers and 85.9% of net spend. Built on 1,067,371 public transaction lines, then checked on unseen customers and on the next six months: 77% of loyal customers bought again, against 24% of lapsed ones.</sub><br>
       <sub><b>Selected:</b> K-Means (k = 4) · compared with a Gaussian Mixture Model</sub>
     </td>
     <td width="50%" valign="top">
