@@ -143,19 +143,25 @@ Successful analytics starts with understanding business problems, defining trust
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/YoussefSaeed1/retail-customer-segmentation-rfm"><img src="assets/rfm-segmentation.jpg" alt="Retail customer segmentation with RFM features"></a>
+      <b>Retail Customer Segmentation (RFM)</b> <sub>(Python + scikit-learn)</sub><br>
+      <sub>Which customers should a retailer protect, develop or win back first? Loyal high-value customers are 38.5% of customers and 85.9% of net spend. Built on 1,067,371 public transaction lines and checked on unseen customers.</sub><br>
+      <sub><b>Selected:</b> K-Means (k = 4) · compared with a Gaussian Mixture Model</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/vehicle-price-prediction"><img src="assets/vehicle-price.png" alt="Vehicle price prediction: actual vs predicted"></a>
       <b>Vehicle Price Prediction</b> <sub>(Python + scikit-learn)</sub><br>
       <sub>Prices 9,820 cars from their specs within 6.9% on average, and 10.2% on car models it has never seen. Leak-free pipeline with data validation and a model card.</sub><br>
       <sub><b>Selected:</b> Gradient Boosting · compared with Random Forest, Ridge regression and a median baseline</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/Heart_Disease_Project"><img src="assets/heart-disease.jpg" alt="Heart disease model: ROC curves and confusion matrix"></a>
       <b>❤️ Heart Disease Risk</b> <sub>(Python + scikit-learn + Streamlit)</sub><br>
       <sub>Logistic regression at a cross-validated ROC AUC of 0.90 on 303 patients, with data validation, a model card and a Streamlit app. Evaluated with repeated cross-validation.</sub><br>
       <sub><b>Selected:</b> logistic regression · compared with Random Forest, Gradient Boosting, SVM (RBF) and a baseline</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/online-shoppers-purchase-intent"><img src="assets/online-shoppers.jpg" alt="Online shopper purchase intent: KNN vs Decision Tree comparison"></a>
       <b>Online Shopper Purchase Intent</b> <sub>(Python + scikit-learn)</sub><br>
