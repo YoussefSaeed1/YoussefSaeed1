@@ -138,9 +138,17 @@ Successful analytics starts with understanding business problems, defining trust
   </tr>
 </table>
 
-## 🤖 Machine learning
+## 🤖 AI & ML
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/YoussefSaeed1/governed-analytics-agent"><img src="assets/governed-agent.jpg" alt="Governed Analytics Agent: free SQL against governed metrics"></a>
+      <b>Governed Analytics Agent</b> <sub>(LLM agents + semantic layer)</sub> · <a href="https://youssefsaeed-portfolio.vercel.app/demos/governed-agent/">Recorded demo</a><br>
+      <sub>Does a semantic layer make an AI agent's answers more trustworthy? Two agents, one LLM, 50 questions, 150 runs each on synthetic data: the governed agent was confidently wrong once, against 11 times for free SQL. The cost was coverage: 83.3% against 99.2%.</sub><br>
+      <sub><b>Built with:</b> Python · DuckDB · YAML semantic layer · Gemini API</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/retail-customer-segmentation-rfm"><img src="assets/rfm-segmentation.jpg" alt="Retail customer segmentation with RFM features"></a>
