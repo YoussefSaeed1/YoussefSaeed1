@@ -138,6 +138,19 @@ Successful analytics starts with understanding business problems, defining trust
   </tr>
 </table>
 
+## 🧪 Experimentation & causal inference
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/YoussefSaeed1/false-lift"><img src="assets/false-lift.jpg" alt="False Lift: with more pilot branches, before/after gives more false lifts and matched branches stay low"></a>
+      <b>False Lift</b> <sub>(Databricks + Python)</sub> · <a href="https://youssefsaeed-portfolio.vercel.app/demos/false-lift/">Results page</a><br>
+      <sub>The pilot worked in 10 branches. Should we roll it out to all of them? 10,000 simulated pilots on real store sales: with nothing changed, a before/after check still said "it worked" in 32 of 100 pilots of 10 branches and 56 of 100 with 40. Matched branches kept false lifts low, but no tested pilot was enough to trust a +10% lift. The rules were locked on GitHub before each run.</sub><br>
+      <sub><b>Built with:</b> Databricks · PySpark · Delta Lake · Python · SciPy</sub>
+    </td>
+  </tr>
+</table>
+
 ## 🤖 AI & ML
 
 <table>
