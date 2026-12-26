@@ -145,7 +145,7 @@ Successful analytics starts with understanding business problems, defining trust
     <td valign="top">
       <a href="https://github.com/YoussefSaeed1/false-lift"><img src="assets/false-lift.jpg" alt="False Lift: with more pilot branches, before/after gives more false lifts and matched branches stay low"></a>
       <b>False Lift</b> <sub>(Databricks + Python)</sub> · <a href="https://youssefsaeed-portfolio.vercel.app/demos/false-lift/">Results page</a><br>
-      <sub>The pilot worked in 10 branches. Should we roll it out to all of them? 10,000 simulated pilots on real store sales: with nothing changed, a before/after check still said "it worked" in 32 of 100 pilots of 10 branches and 56 of 100 with 40. Matched branches kept false lifts low, but no tested pilot was enough to trust a +10% lift. The rules were locked on GitHub before each run.</sub><br>
+      <sub>The pilot worked in 10 branches. Should we roll it out to all of them? 10,000 simulated pilots on real store sales: with nothing changed, a before/after check still said "it worked" in 28 of 100 pilots of 10 branches and 56 of 100 with 40. Randomly chosen pilots compared with matched branches kept false lifts under 5 in 100, but no tested pilot was enough to trust a +10% lift. The rules were locked on GitHub before each run.</sub><br>
       <sub><b>Built with:</b> Databricks · PySpark · Delta Lake · Python · SciPy</sub>
     </td>
   </tr>
@@ -204,33 +204,33 @@ Every project starts from the decision it supports. Each one is a Power BI Proje
       <sub>Revenue is up 21.8% but stockouts are rising: which products need higher reorder points? 5 pages, warehouse-level security, data quality checks.</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/YoussefSaeed1/powerbi-projects/tree/main/04-procure-to-pay"><img src="assets/p2p.jpg" alt="Procure-to-Pay Performance dashboard"></a>
+      <b>Procure-to-Pay Performance</b><br>
+      <sub>Where the procurement cycle loses time: 26.9 days from request to receipt, 8.2% maverick spend.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/powerbi-projects/tree/main/02-pharma-trade-intelligence-egypt"><img src="assets/pharma.jpg" alt="Pharmaceutical Trade Intelligence, Egypt dashboard"></a>
       <b>Pharmaceutical Trade Intelligence, Egypt</b><br>
       <sub>Real UN Comtrade data: imports down 16.5% in 2025, Belgium and Switzerland supply 69%.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/powerbi-projects/tree/main/09-motor-insurance-portfolio"><img src="assets/insurance.jpg" alt="Motor Insurance Portfolio dashboard"></a>
       <b>Motor Insurance Portfolio</b><br>
       <sub>Loss ratio up to 66.2% as claim costs rose 21%; drivers aged 18–25 run at 110.7%.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/powerbi-projects/tree/main/10-aftersales-performance"><img src="assets/aftersales.jpg" alt="Aftersales Performance dashboard"></a>
       <b>Aftersales Performance</b><br>
       <sub>Sales up 28% while workshop visits fell 11%; owners leave when the warranty ends (79% come back before it, 41% after).</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/powerbi-projects/tree/main/03-sales-tracker"><img src="assets/sales-tracker.jpg" alt="Sales Tracker dashboard"></a>
       <b>Sales Tracker</b><br>
       <sub>$24.91M revenue at 41.97% margin, and bikes bring in almost 95% of it.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/YoussefSaeed1/powerbi-projects/tree/main/04-procure-to-pay"><img src="assets/p2p.jpg" alt="Procure-to-Pay Performance dashboard"></a>
-      <b>Procure-to-Pay Performance</b><br>
-      <sub>Where the procurement cycle loses time: 26.9 days from request to receipt, 8.2% maverick spend.</sub>
     </td>
   </tr>
   <tr>
