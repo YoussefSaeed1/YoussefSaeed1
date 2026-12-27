@@ -180,7 +180,7 @@ Successful analytics starts with understanding business problems, defining trust
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/vehicle-price-prediction"><img src="assets/vehicle-price.png" alt="Vehicle price prediction: actual vs predicted"></a>
       <b>Vehicle Price Prediction</b> <sub>(Python + scikit-learn)</sub><br>
-      <sub>Prices 9,820 cars from their specs within 6.9% on average, and 10.2% on car models it has never seen. Leak-free pipeline with data validation and a model card.</sub><br>
+      <sub>Built on 9,820 cars: prices unseen test cars from their specs within 6.9% on average, and 10.2% on car models it has never seen. Leak-free pipeline with data validation and a model card.</sub><br>
       <sub><b>Selected:</b> Gradient Boosting · compared with Random Forest, Ridge regression and a median baseline</sub>
     </td>
     <td width="50%" valign="top">
@@ -213,7 +213,7 @@ Every project starts from the decision it supports. Each one is a Power BI Proje
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/powerbi-projects/tree/main/02-pharma-trade-intelligence-egypt"><img src="assets/pharma.jpg" alt="Pharmaceutical Trade Intelligence, Egypt dashboard"></a>
       <b>Pharmaceutical Trade Intelligence, Egypt</b><br>
-      <sub>Real UN Comtrade data: imports down 16.5% in 2025, Belgium and Switzerland supply 69%.</sub>
+      <sub>Real UN Comtrade data: reported imports down 16.5% in January to September 2025 (1.3% for January to July), Belgium and Switzerland supply 69%.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/powerbi-projects/tree/main/09-motor-insurance-portfolio"><img src="assets/insurance.jpg" alt="Motor Insurance Portfolio dashboard"></a>
