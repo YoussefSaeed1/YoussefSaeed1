@@ -15,6 +15,8 @@ START, END = "<!-- REPOS:START -->", "<!-- REPOS:END -->"
 
 # Used only when a repository has no "About" description on GitHub.
 FALLBACK = {
+    "customer-segment-finder": "Web app for the RFM segmentation project: place one customer, segment an invoice file, or ask an AI assistant about the results",
+    "governed-analytics-agent": "Does a semantic layer make an AI agent's answers more trustworthy? Two agents, one LLM, 50 questions",
     "portfolio": "Personal portfolio website: analytics, Power BI and machine learning projects, skills, experience and speaking",
     "powerbi-projects": "Power BI dashboards built around business questions, with findings and full report pages",
     "Heart_Disease_Project": "Heart disease risk prediction: ML pipeline and a Streamlit app",
@@ -27,6 +29,7 @@ FALLBACK = {
 SKIP = {USER, "YoussefSaeed1.github.io", "open-data-platform"}
 # Preferred live links, used instead of the repo's Website field.
 HOMEPAGE = {"portfolio": "https://youssefsaeed-portfolio.vercel.app/",
+            "retail-customer-segmentation-rfm": "https://customer-segment-finder.vercel.app",
             "supply-chain-planning-control-tower": "https://youssefsaeed-portfolio.vercel.app/demos/supply-chain/",
             "intelligent-demand-forecasting": "https://idf-web.vercel.app"}
 LANG_ICON = {"Python": "🐍", "Jupyter Notebook": "📓", "HTML": "🌐", "JavaScript": "🟨",
