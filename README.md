@@ -165,7 +165,7 @@ Successful analytics starts with understanding business problems, defining trust
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/retail-customer-segmentation-rfm"><img src="assets/rfm-segmentation.jpg" alt="Retail customer segmentation with RFM features"></a>
-      <b>Retail Customer Segmentation (RFM)</b> <sub>(Python + scikit-learn)</sub><br>
+      <b>Retail Customer Segmentation (RFM)</b> <sub>(Python + scikit-learn)</sub> · <a href="https://customer-segment-finder.vercel.app">Live app</a><br>
       <sub>Which customers should a retailer protect, develop or win back first? Loyal high-value customers are 38.5% of customers and 85.9% of net spend. Built on 1,067,371 public transaction lines, then checked on unseen customers and on the next six months: 77% of loyal customers bought again, against 24% of lapsed ones.</sub><br>
       <sub><b>Selected:</b> K-Means (k = 4) · compared with a Gaussian Mixture Model</sub>
     </td>
@@ -282,9 +282,9 @@ Every project starts from the decision it supports. Each one is a Power BI Proje
 | [**portfolio**](https://github.com/YoussefSaeed1/portfolio) · [live](https://youssefsaeed-portfolio.vercel.app/) | Personal portfolio website: analytics, Power BI and machine learning projects, skills, experience and speaking | 🌐 HTML | Dec 2026 |
 | [**powerbi-projects**](https://github.com/YoussefSaeed1/powerbi-projects) | Power BI dashboards built around business questions, with findings and full report pages | 🐍 Python | Dec 2026 |
 | [**vehicle-price-prediction**](https://github.com/YoussefSaeed1/vehicle-price-prediction) | Predicting car MSRP from specs with scikit-learn: leak-free pipeline, Gradient Boosting (6.9% MAPE), unseen-model evaluation | 📓 Jupyter Notebook | Dec 2026 |
+| [**retail-customer-segmentation-rfm**](https://github.com/YoussefSaeed1/retail-customer-segmentation-rfm) · [live](https://customer-segment-finder.vercel.app) | Customer segmentation of 1M+ retail transactions with RFM features: K-Means vs Gaussian Mixture Model, tested on unseen customers. 38.5% of customers bring in 85.9% of net spend. | 📓 Jupyter Notebook | Jan 2027 |
 | [**false-lift**](https://github.com/YoussefSaeed1/false-lift) | How often do branch pilots say "it worked" when nothing changed? | 📓 Jupyter Notebook | Dec 2026 |
 | [**governed-analytics-agent**](https://github.com/YoussefSaeed1/governed-analytics-agent) | — | 🐍 Python | Dec 2026 |
-| [**retail-customer-segmentation-rfm**](https://github.com/YoussefSaeed1/retail-customer-segmentation-rfm) · [live](https://customer-segment-finder.vercel.app) | Customer segmentation of 1M+ retail transactions with RFM features: K-Means vs Gaussian Mixture Model, tested on unseen customers. 38.5% of customers bring in 85.9% of net spend. | 📓 Jupyter Notebook | Dec 2026 |
 | [**online-shoppers-purchase-intent**](https://github.com/YoussefSaeed1/online-shoppers-purchase-intent) | Predicting online shopper purchase intent with KNN vs Decision Tree (UCI dataset, 12K sessions), including leakage audit and duplicate-aware sensitivity analysis. | 📓 Jupyter Notebook | Dec 2026 |
 | [**intelligent-demand-forecasting**](https://github.com/YoussefSaeed1/intelligent-demand-forecasting) · [live](https://idf-web.vercel.app) | ML vs baseline demand forecasting on Store Item & M5 (Walmart), with inventory simulation, Power BI report and a live Next.js/FastAPI research app | 🐍 Python | Nov 2026 |
 | [**supply-chain-planning-control-tower**](https://github.com/YoussefSaeed1/supply-chain-planning-control-tower) · [live](https://youssefsaeed-portfolio.vercel.app/demos/supply-chain/) | Supply chain planning control tower: MPS, BOM explosion, MRP netting, shortages, procurement and capacity on synthetic data | 🐍 Python | Nov 2026 |
