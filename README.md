@@ -10,8 +10,9 @@
   <b>Bridging Data, AI &amp; Business Strategy</b>
 </p>
 
+<h3 align="center">🌐 <a href="https://youssefsaeed-portfolio.vercel.app/">See my portfolio: youssefsaeed-portfolio.vercel.app</a></h3>
+
 <p align="center">
-  <a href="https://youssefsaeed-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-37A99B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/youssef-saeed1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:youssefsaeed206@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://cal.com/youssefsaeed"><img src="https://img.shields.io/badge/Book_a_call-292929?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a call"></a>
