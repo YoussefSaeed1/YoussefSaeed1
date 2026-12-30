@@ -30,6 +30,7 @@ SKIP = {USER, "YoussefSaeed1.github.io", "open-data-platform"}
 # Preferred live links, used instead of the repo's Website field.
 HOMEPAGE = {"portfolio": "https://youssefsaeed-portfolio.vercel.app/",
             "retail-customer-segmentation-rfm": "https://customer-segment-finder.vercel.app",
+            "online-shoppers-purchase-intent": "https://online-purchase-intent.vercel.app",
             "supply-chain-planning-control-tower": "https://youssefsaeed-portfolio.vercel.app/demos/supply-chain/",
             "intelligent-demand-forecasting": "https://idf-web.vercel.app"}
 LANG_ICON = {"Python": "🐍", "Jupyter Notebook": "📓", "HTML": "🌐", "JavaScript": "🟨",

@@ -167,12 +167,12 @@ Successful analytics starts with understanding business problems, defining trust
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/retail-customer-segmentation-rfm"><img src="assets/rfm-segmentation.jpg" alt="Retail customer segmentation with RFM features"></a>
       <b>Retail Customer Segmentation (RFM)</b> <sub>(Python + scikit-learn)</sub> · <a href="https://customer-segment-finder.vercel.app">Live app</a><br>
-      <sub>Which customers should a retailer protect, develop or win back first? Loyal high-value customers are 38.5% of customers and 85.9% of net spend. Built on 1,067,371 public transaction lines, then checked on unseen customers and on the next six months: 77% of loyal customers bought again, against 24% of lapsed ones.</sub><br>
+      <sub>Which customers should a retailer protect, develop or win back first? Loyal high-value customers are 38.5% of customers and 85.9% of net spend. Built on 1,067,371 public transaction lines, then checked on unseen customers and on the next six months: 75% of loyal customers bought again, against 29% of lapsed ones.</sub><br>
       <sub><b>Selected:</b> K-Means (k = 4) · compared with a Gaussian Mixture Model</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefSaeed1/online-shoppers-purchase-intent"><img src="assets/online-shoppers.jpg" alt="Online shopper purchase intent: KNN vs Decision Tree comparison"></a>
-      <b>Online Shopper Purchase Intent</b> <sub>(Python + scikit-learn)</sub><br>
+      <b>Online Shopper Purchase Intent</b> <sub>(Python + scikit-learn)</sub> · <a href="https://online-purchase-intent.vercel.app">Live app</a><br>
       <sub>Decision Tree vs KNN on 12,330 sessions (test F1 0.65 vs 0.47, ROC AUC 0.92 vs 0.73), with a leakage audit: 79% of the signal comes from PageValues, and without it F1 falls to 0.31. Duplicate-aware grouped split included.</sub><br>
       <sub><b>Selected:</b> Decision Tree · compared with KNN and an all-negative baseline</sub>
     </td>
@@ -288,7 +288,7 @@ Every project starts from the decision it supports. Each one is a Power BI Proje
 | [**powerbi-projects**](https://github.com/YoussefSaeed1/powerbi-projects) | Power BI dashboards built around business questions, with findings and full report pages | 🐍 Python | Dec 2026 |
 | [**vehicle-price-prediction**](https://github.com/YoussefSaeed1/vehicle-price-prediction) | Predicting car MSRP from specs with scikit-learn: leak-free pipeline, Gradient Boosting (6.9% MAPE), unseen-model evaluation | 📓 Jupyter Notebook | Dec 2026 |
 | [**governed-analytics-agent**](https://github.com/YoussefSaeed1/governed-analytics-agent) | Does a semantic layer make an AI agent's answers more trustworthy? Two agents, one LLM, 50 questions | 🐍 Python | Dec 2026 |
-| [**online-shoppers-purchase-intent**](https://github.com/YoussefSaeed1/online-shoppers-purchase-intent) | Predicting online shopper purchase intent with KNN vs Decision Tree (UCI dataset, 12K sessions), including leakage audit and duplicate-aware sensitivity analysis. | 📓 Jupyter Notebook | Dec 2026 |
+| [**online-shoppers-purchase-intent**](https://github.com/YoussefSaeed1/online-shoppers-purchase-intent) · [live](https://online-purchase-intent.vercel.app) | Predicting online shopper purchase intent with KNN vs Decision Tree (UCI dataset, 12K sessions), including leakage audit and duplicate-aware sensitivity analysis. | 📓 Jupyter Notebook | Dec 2026 |
 | [**Heart_Disease_Project**](https://github.com/YoussefSaeed1/Heart_Disease_Project) | Heart disease risk on the UCI Cleveland data: leak-free scikit-learn pipeline, repeated CV (ROC AUC 0.90), data validation, model card and a Streamlit app | 📓 Jupyter Notebook | Oct 2026 |
 <!-- REPOS:END -->
 
