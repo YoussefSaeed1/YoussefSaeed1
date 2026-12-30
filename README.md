@@ -117,7 +117,7 @@ Successful analytics starts with understanding business problems, defining trust
 <table>
   <tr>
     <td valign="top">
-      <a href="https://github.com/YoussefSaeed1/intelligent-demand-forecasting"><img src="assets/demand-forecasting.jpg" alt="Intelligent Demand Forecasting: Power BI executive overview"></a>
+      <a href="https://github.com/YoussefSaeed1/intelligent-demand-forecasting"><img src="assets/demand-forecasting.jpg" alt="Intelligent Demand Forecasting: results page of the web app"></a>
       <b>Does machine learning forecast daily retail demand better than simple baselines, and what would that mean for replenishment?</b><br>
       <sub>13 forecasting methods (seasonal baselines, exponential smoothing, Croston/SBA/TSB, global Random Forest and LightGBM) on Store Item (500 series) and Walmart M5 (30,490 series), 28 days ahead, leakage-safe, with a sealed final holdout. LightGBM cut Store Item MAE to 5.43 from 12.81 (seasonal naive); on intermittent M5 the selected Random Forest beat a 28-day moving average by only 1.7%. A lost-sales inventory simulation showed better accuracy did not reliably lower cost. Delivered as a Power BI report and a live Next.js, FastAPI and PostgreSQL research app.</sub><br>
       <sub><b><a href="https://idf-web.vercel.app">Live demo</a></b> · <a href="https://github.com/YoussefSaeed1/intelligent-demand-forecasting">Code and README</a> · Python · scikit-learn · LightGBM · statsmodels · Power BI · Next.js · FastAPI · Supabase · Vercel</sub>
